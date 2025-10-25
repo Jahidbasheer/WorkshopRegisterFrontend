@@ -1,0 +1,11 @@
+*{
+  font-family: "Marcellus", serif;
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  
+}
+.bg{
+  background-color: rgba(0, 0, 0, 0.46);
+  color: white;
+}

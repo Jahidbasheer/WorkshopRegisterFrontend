@@ -1,0 +1,1 @@
+export const serverURL='https://workshopregister-1.onrender.com'
